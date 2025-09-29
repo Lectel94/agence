@@ -41,30 +41,30 @@
                     <form @submit.prevent="generarReporte">
                         <!-- Period Selection -->
                         <div class="row mb-4">
-                            <div class="col-md-8">
-                                <div class="d-flex align-items-center">
-                                    <label class="form-label mb-0 me-3 fw-semibold">Período de Análisis:</label>
-                                    <div class="d-flex align-items-center gap-2 flex-wrap">
-                                        <div class="d-flex align-items-center gap-1">
-                                            <select class="form-select form-select-sm" style="width: 120px;"
-                                                v-model="filtros.mes_inicio" required>
+                            <div class="col-12 col-md-8">
+                                <div class="d-flex flex-column flex-md-row align-items-md-center gap-2 gap-md-3">
+                                    <label class="form-label mb-0 fw-semibold">Período de Análisis:</label>
+                                    <div class="d-flex flex-column flex-md-row align-items-center gap-2 flex-wrap mb-3">
+                                        <div class="d-flex align-items-center gap-1 flex-grow-1">
+                                            <select class="form-select form-select-sm w-auto flex-grow-1 flex-md-grow-0"
+                                                style="min-width: 100px;" v-model="filtros.mes_inicio" required>
                                                 <option v-for="(mes, index) in meses" :value="index + 1">@{{ mes }}
                                                 </option>
                                             </select>
-                                            <select class="form-select form-select-sm" style="width: 100px;"
-                                                v-model="filtros.ano_inicio" required>
+                                            <select class="form-select form-select-sm w-auto flex-grow-1 flex-md-grow-0"
+                                                style="min-width: 80px;" v-model="filtros.ano_inicio" required>
                                                 <option v-for="ano in anos" :value="ano">@{{ ano }}</option>
                                             </select>
                                         </div>
-                                        <span class="mx-2 text-muted">a</span>
-                                        <div class="d-flex align-items-center gap-1">
-                                            <select class="form-select form-select-sm" style="width: 120px;"
-                                                v-model="filtros.mes_fin" required>
+                                        <span class="mx-1 mx-md-2 text-muted">a</span>
+                                        <div class="d-flex align-items-center gap-1 flex-grow-1">
+                                            <select class="form-select form-select-sm w-auto flex-grow-1 flex-md-grow-0"
+                                                style="min-width: 100px;" v-model="filtros.mes_fin" required>
                                                 <option v-for="(mes, index) in meses" :value="index + 1">@{{ mes }}
                                                 </option>
                                             </select>
-                                            <select class="form-select form-select-sm" style="width: 100px;"
-                                                v-model="filtros.ano_fin" required>
+                                            <select class="form-select form-select-sm w-auto flex-grow-1 flex-md-grow-0"
+                                                style="min-width: 80px;" v-model="filtros.ano_fin" required>
                                                 <option v-for="ano in anos" :value="ano">@{{ ano }}</option>
                                             </select>
                                         </div>

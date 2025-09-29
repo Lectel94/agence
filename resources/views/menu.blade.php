@@ -251,6 +251,12 @@
                 padding: 1.5rem;
             }
         }
+
+        @media (max-width: 767.98px) {
+            .responsive-selects {
+                width: 100%;
+            }
+        }
     </style>
 </head>
 

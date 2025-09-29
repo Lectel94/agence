@@ -12,9 +12,9 @@
     <!-- Main Content -->
     <div class="container-fluid px-4 py-4">
         <CENTER>
-            <H1>Prot�tipo para Avalia��o de Candidato.</H1>
+            <H1>Protótipo para Avaliaco de Candidato.</H1>
             <p>
-                A Avalia��o consiste no desenvolvimento da funcionalidade "<a
+                A Avaliaco consiste no desenvolvimento da funcionalidade "<a
                     href="{{ route('con_desempenho') }}">Performance Comercial</a>" (Comercial -> Performance
                 Comercial).
         </CENTER><br>
